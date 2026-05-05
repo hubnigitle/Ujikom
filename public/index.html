@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Inventaris</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Login</h2>
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+
+<p id="userInfo"></p>
+
+<hr>
+
+<h1>Inventaris</h1>
+
+<input id="name" placeholder="Nama Barang">
+<input id="category" placeholder="Kategori">
+<input id="stock" type="number" placeholder="Stock">
+<button onclick="addItem()">Tambah</button>
+
+<br><br>
+
+<input id="search" placeholder="Cari barang">
+<button onclick="search()">Cari</button>
+
+<hr>
+
+<h2>Barang</h2>
+<div id="items"></div>
+
+<hr>
+
+<h2>Peminjaman</h2>
+<div id="loans"></div>
+
+<hr>
+
+<h2>Laporan</h2>
+<div id="report"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

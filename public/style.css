@@ -1,0 +1,41 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+input {
+  margin: 5px;
+}
+
+.card {
+  border: 1px solid black;
+  margin: 5px;
+  padding: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+button {
+  cursor: pointer;
+  z-index: 2;
+  position: relative;
+}
+
+#report {
+  margin-top: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 10px;
+  width: 300px;
+}
+
+th {
+  background-color: #333;
+  color: white;
+}
+
+td, th {
+  text-align: center;
+}

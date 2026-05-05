@@ -1,0 +1,10 @@
+const express = require("express");
+const router = express.Router();
+const ctrl = require("../controllers/itemController");
+router.get("/search/:key", ctrl.searchItem);
+router.get("/", ctrl.getItems);
+router.post("/", ctrl.addItem);
+router.delete("/:id", ctrl.deleteItem);
+router.put("/:id", ctrl.updateItem);
+router.get("/report", ctrl.report);
+module.exports = router;
